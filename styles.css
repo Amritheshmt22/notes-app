@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  background: #f4f1ea;
+  color: #2f2a24;
+  padding: 24px 16px 48px;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  color: #7a7166;
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+form#note-form {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 2px 10px rgba(60, 50, 35, 0.08);
+}
+
+input[type="text"],
+textarea,
+input[type="search"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  border: 2px solid #e3dccd;
+  border-radius: 9px;
+  background: #fdfcf9;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #c98f2f;
+}
+
+textarea {
+  resize: vertical;
+  margin-top: 10px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.char-count {
+  font-size: 0.78rem;
+  color: #9a9083;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  background: #c98f2f;
+  color: #fff;
+  transition: background 0.15s, transform 0.05s;
+}
+
+button:hover { background: #b37f27; }
+button:active { transform: scale(0.97); }
+
+button.ghost {
+  background: #eee7d8;
+  color: #2f2a24;
+}
+
+button.ghost:hover { background: #e4dcc9; }
+
+.error {
+  color: #b3261e;
+  font-size: 0.88rem;
+  margin-top: 10px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0 14px;
+}
+
+.toolbar input[type="search"] {
+  flex: 1;
+}
+
+.count {
+  font-size: 0.85rem;
+  color: #7a7166;
+  white-space: nowrap;
+}
+
+.notes {
+  display: grid;
+  gap: 12px;
+}
+
+.note-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(60, 50, 35, 0.07);
+  border-left: 4px solid #c98f2f;
+}
+
+.note-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.note-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.note-time {
+  font-size: 0.72rem;
+  color: #9a9083;
+  margin-top: 2px;
+}
+
+.note-body {
+  margin-top: 8px;
+  font-size: 0.92rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.note-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.note-actions button {
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  border-radius: 7px;
+}
+
+.btn-edit {
+  background: #eef0f3;
+  color: #2f4a6d;
+}
+
+.btn-edit:hover { background: #e0e4ea; }
+
+.btn-delete {
+  background: #fae9e7;
+  color: #b3261e;
+}
+
+.btn-delete:hover { background: #f5d9d6; }
+
+.empty {
+  text-align: center;
+  color: #9a9083;
+  font-size: 0.92rem;
+  padding: 30px 0;
+}
+
+dialog {
+  border: none;
+  border-radius: 14px;
+  padding: 22px;
+  width: min(480px, 92vw);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+dialog h2 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+dialog textarea {
+  margin-top: 10px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+@media (max-width: 480px) {
+  body { padding: 16px 12px 40px; }
+  h1 { font-size: 1.5rem; }
+  .toolbar { flex-direction: column; align-items: stretch; gap: 8px; }
+  .count { text-align: right; }
+}
